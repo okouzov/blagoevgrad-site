@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+tools/external_links.txt
+.Rhistory

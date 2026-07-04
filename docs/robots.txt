@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ИМЕ.github.io/ИМЕ-НА-ХРАНИЛИЩЕТО/sitemap.xml
